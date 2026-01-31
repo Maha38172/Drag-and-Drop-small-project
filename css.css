@@ -1,0 +1,63 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+  box-sizing: border-box;
+ padding: 0;
+  margin: 0;
+}
+body{
+  min-height: 100vh;
+}
+.container{
+  width: 100%;
+  min-height: 800px;
+  text-align: center;
+  margin: auto;
+  padding: 20px;
+}
+.board{
+  padding: 2rem;
+  display: grid;
+  gap:2rem;
+  grid-template-columns: repeat(auto-fit,minmax(auto-fit,1fr));
+}
+.list{
+  width:100%;
+  background: #eee;
+  border-radius: 10px;
+  padding: 10px;
+  min-height:200px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1)
+}
+h1{
+  margin-bottom: 15px;
+}
+h2{
+  margin-bottom: 15px;
+}
+.card{
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  cursor: grab;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: all 0.3s linear;
+}
+.card:active{
+  cursor: grabbing;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transform: scale(1.05)
+}
+.list.over{
+  background: #ddd
+}
+@media (min-width:768px){
+  .board{
+    padding: 2rem;
+    display: grid;
+    gap:2rem;
+    grid-template-columns: repeat(auto-fit,minmax(auto-fit,1fr));
+  }
+}
